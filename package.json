@@ -24,14 +24,15 @@
         "arches_controlled_lists": "archesproject/arches-controlled-lists#dev/1.2.x"
     },
     "devDependencies": {
-        "arches-dev-dependencies": "archesproject/arches-dev-dependencies#dev/8.1.x"
+        "arches-dev-dependencies": "archesproject/arches-dev-dependencies#dev/8.1.x",
+        "terser-webpack-plugin": "^5.6.1"
     },
-    "nodeModulesPaths": {
-    },
+    "nodeModulesPaths": {},
     "overrides": {
         "moment-timezone": "^0.5.45",
         "nomnom": "npm:@gerhobbelt/nomnom",
-        "rimraf": "^5.0.7", 
-        "underscore": "^1.13.6"
+        "rimraf": "^5.0.7",
+        "underscore": "^1.13.6",
+        "webpack": "5.112.0"
     }
 }
