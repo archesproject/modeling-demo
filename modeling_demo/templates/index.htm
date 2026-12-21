@@ -27,6 +27,9 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 <!--<![endif]-->
 
 <head>
+    {% if app_settings.GOOGLE_ANALYTICS_TRACKING_ID %}
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','{{ app_settings.GOOGLE_ANALYTICS_TRACKING_ID }}');</script>
+    {% endif %}
     <title>{{ app_title }}</title>
 
     <!-- Meta -->
@@ -126,6 +129,9 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 </head>
 
 <body id="body" data-spy="scroll" style="overflow-y: hidden;" data-target=".splash-nav" class="demo-lightbox-gallery">
+    {% if app_settings.GOOGLE_ANALYTICS_TRACKING_ID %}
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ app_settings.GOOGLE_ANALYTICS_TRACKING_ID }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    {% endif %}
 
     <!--=== Header ===-->
     <nav class="v5-splash-navbar navbar" role="navigation">
